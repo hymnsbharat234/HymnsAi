@@ -1,0 +1,224 @@
+.portfolio {
+  padding: 100px 0;
+  background: var(--bg-primary);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.portfolio-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(99, 102, 241, 0.15);
+}
+
+.portfolio-header {
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+}
+
+.portfolio-header.gradient-1 {
+  background: var(--gradient-1);
+}
+
+.portfolio-header.gradient-2 {
+  background: var(--gradient-2);
+}
+
+.portfolio-header.gradient-3 {
+  background: var(--gradient-3);
+}
+
+.portfolio-icon {
+  font-size: 3.5rem;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  flex-shrink: 0;
+  backdrop-filter: blur(10px);
+}
+
+.portfolio-client-info {
+  flex: 1;
+}
+
+.portfolio-client {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.portfolio-location {
+  font-size: 1rem;
+  opacity: 0.9;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.portfolio-body {
+  padding: 32px;
+}
+
+.portfolio-description {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.portfolio-technologies {
+  margin-bottom: 32px;
+}
+
+.tech-title,
+.features-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tech-title::before {
+  content: '⚙️';
+  font-size: 1.25rem;
+}
+
+.features-title::before {
+  content: '✨';
+  font-size: 1.25rem;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tech-tag {
+  background: var(--bg-secondary);
+  color: var(--primary-color);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 2px solid var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+.tech-tag:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.portfolio-features {
+  padding-top: 24px;
+  border-top: 2px solid var(--border-color);
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.feature-item:last-child {
+  margin-bottom: 0;
+}
+
+.feature-check {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(99, 102, 241, 0.1);
+  border-radius: 50%;
+}
+
+@media (min-width: 1200px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 968px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-header {
+    padding: 24px;
+  }
+
+  .portfolio-body {
+    padding: 24px;
+  }
+
+  .portfolio-client {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio {
+    padding: 80px 0;
+  }
+
+  .portfolio-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .portfolio-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 3rem;
+  }
+
+  .portfolio-client {
+    font-size: 1.375rem;
+  }
+
+  .portfolio-description {
+    font-size: 1rem;
+  }
+}
+
